@@ -26,6 +26,7 @@ const sections = [
   ['inscripcion-frankfurt', 'Inscripción de Frankfurt', 'inscripcion-frankfurt.html', 'prayers-view', 'El amuleto de plata de Frankfurt y la inscripción que conserva.'],
   ['israel-vs-juda', 'Israel vs Judá', 'israel-juda.html', 'extinct-view', ''],
   ['joseph-y-yeshua', 'Joseph y Yashua', 'joseph-yeshua.html', 'prayers-view', ''],
+  ['judas-inocente', 'Judas Inocente', 'judas-inocente.html', 'prayers-view', ''],
   ['judea', 'Judea', 'judea.html', 'prayers-view', 'Lugares, acontecimientos y contexto histórico de Judea.'],
   ['cara-de-dios', 'La cara de Elaha', 'cara-de-dios.html', 'face-view', 'Textos y representaciones sobre cómo se describe la presencia divina.'],
   ['linea-de-tiempo', 'Línea de tiempo', 'linea-tiempo.html', 'timeline-view', 'Recorrido cronológico por relatos bíblicos, textos extracanónicos y contexto histórico.'],
