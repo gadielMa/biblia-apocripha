@@ -183,13 +183,17 @@ figure.messiah-book-art.birth-feature-art > img { display: block; width: 100%; m
 .timeline-key { display: flex; flex-wrap: wrap; gap: .4rem; }
 .timeline-era-key { padding: .2rem .55rem; border-radius: 999px; background: #f1f3f6; }
 .timeline-scroll, .genealogy-scroll { max-width: 100%; overflow-x: auto; padding: 1.6rem .2rem .8rem; }
-.timeline-track { display: flex; width: 100%; min-width: 0; align-items: stretch; gap: .4rem; }
+.timeline-scroll { padding-top: 2.6rem; }
+.timeline-track { --timeline-gap: .4rem; --timeline-axis-offset: -1.8rem; --timeline-marker-center: 1.95rem; display: flex; width: 100%; min-width: 0; align-items: stretch; gap: var(--timeline-gap); }
 .timeline-event { position: relative; display: flex; width: calc((100% - 1.6rem) / 5); flex: 0 0 calc((100% - 1.6rem) / 5); flex-direction: column; align-self: stretch; padding: .5rem; border: 1px solid var(--line); border-radius: 16px; background: linear-gradient(#f4f8fc, #fff); }
-.timeline-event::before { position: absolute; top: -1.55rem; left: 1.5rem; width: .9rem; height: .9rem; border: 4px solid white; border-radius: 50%; background: #74a86c; box-shadow: 0 0 0 2px #74a86c; content: ""; }
+.timeline-event::before { position: absolute; top: var(--timeline-axis-offset); left: -1px; right: calc(-2px - var(--timeline-gap)); height: 4px; transform: translateY(-50%); background: #397044; content: ""; }
+.timeline-event:first-child::before { left: var(--timeline-marker-center); }
+.timeline-event:last-child::before { right: calc(100% - var(--timeline-marker-center)); }
+.timeline-event::after { position: absolute; top: var(--timeline-axis-offset); left: var(--timeline-marker-center); width: .9rem; height: .9rem; transform: translate(-50%, -50%); border: 4px solid white; border-radius: 50%; background: #74a86c; box-shadow: 0 0 0 2px #397044; content: ""; }
 .timeline-image { display: block; width: 100%; height: auto; max-height: none; object-fit: contain; border-radius: 10px; }
 .timeline-date { color: var(--muted); font-size: .72rem; font-weight: 750; }
 .timeline-event h3 { margin: .1rem 0 .4rem; font-size: .95rem; }
-.timeline-description { color: #52657c; font-size: .76rem; line-height: 1.38; }
+.timeline-description, .timeline-event > p { color: #52657c; font-size: .76rem; line-height: 1.38; }
 .patriarch-lifespans { margin-top: 2.5rem; padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(145deg, #f4f8fc, #fff); }
 .patriarch-lifespans h2 { margin-top: 0; }
 .patriarch-chart-scroll { max-width: 100%; overflow-x: auto; padding: .75rem 0; }

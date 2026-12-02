@@ -78,7 +78,7 @@ if (!section) {
     });
     if (section.id === 'catalogo') await import('./catalog-page.mjs?v=72');
     if (section.id === 'calendario-jubileos') initializeCalendar();
-    if (section.id === 'linea-de-tiempo') await import('./timeline-page.mjs?v=80');
+    if (section.id === 'linea-de-tiempo') await import('./timeline-page.mjs?v=87');
     if (section.id === 'arbol-genealogico') await import('./genealogy-page.mjs?v=73');
     if (section.id === 'dragones') await import('./dragones-page.mjs');
   } catch (error) {

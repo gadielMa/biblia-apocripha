@@ -100,7 +100,7 @@ if (timelineTrack) {
   });
   const timelineOrder = [
     'Adán y Eva', 'Set y Enós', 'Enoc y los vigilantes', 'Abraham y la promesa', 'Jacob y Judá', 'José y sus hermanos', 'El nacimiento y rescate de Moisés',
-    'Moisés abre el mar Rojo', 'La Roca de Moisés', 'Moisés anuncia un profeta', 'Isaías y Emanuel', 'El mundo del Segundo Templo', 'Jesús bebé', 'Simeón carga al niño Jesús',
+    'Moisés abre el mar Rojo', 'Moisés golpea la roca en Refidim', 'Moisés anuncia un profeta', 'Isaías y Emanuel', 'El mundo del Segundo Templo', 'Jesús bebé', 'Simeón carga al niño Jesús',
     'Huida a Egipto', 'Relatos del niño Jesús', 'Jesús adolescente en el Templo', 'Ayuno y tentación en el desierto',
     'Jesús adulto', 'Parábolas, signos y discípulos', 'La cena y el arresto', 'Pasión, muerte y sepultura', 'Evangelio de Nicodemo',
     'Jesús resucitado', 'Carino y Leucio, testigos del descenso', 'El Resucitado en María Magdalena y Nag Hammadi',
@@ -118,7 +118,7 @@ if (timelineTrack) {
     'Isaías y Emanuel': [-700, '700 años antes de Cristo (aprox.)'],
     'El mundo del Segundo Templo': [-200, '200 años antes de Cristo (aprox.)'],
     'Moisés abre el mar Rojo': [-1300, '1300 años antes de Cristo (aprox.)'],
-    'La Roca de Moisés': [-1300, 'después del mar Rojo · antes del Sinaí (Éxodo 17)'],
+    'Moisés golpea la roca en Refidim': [-1300, 'después del mar Rojo · antes del Sinaí (Éxodo 17)'],
     'Jesús bebé': [-1, '11 de septiembre de 1 a. C. · hipótesis'],
     'Simeón carga al niño Jesús': [-1, '1 a. C.'],
     'Huida a Egipto': [-1, 'infancia de Jesús · relato de Mateo'],
@@ -153,6 +153,7 @@ if (timelineTrack) {
 if (timelineTrack) {
   const milestones = [
     ['al principio · Génesis 1:1–2', 'La tierra caótica y el Espíritu sobre las aguas', '«En el principio, cuando Dios creó los cielos y la tierra, reinaba el caos y no había nada en ella. El abismo estaba sumido en la oscuridad, y el Espíritu de Dios aleteaba sobre las aguas.»', 'Génesis 1:1–2', 'lectura/?obra=rvr1909-genesis&capitulo=1#pasaje-1-1', 'origins'],
+    ['segundo día · Génesis 1:6–8', 'La creación del firmamento', 'En Génesis, Dios crea el firmamento para separar las aguas de arriba de las de abajo y lo llama «cielos».', 'Génesis 1:6–8', 'lectura/?obra=rvr1909-genesis&capitulo=1#pasaje-1-6', 'origins'],
     ['visión apocalíptica · caída de Satanás', 'Satanás y un tercio de los ángeles caen a la tierra', 'Apocalipsis describe al gran dragón arrastrando la tercera parte de las estrellas y arrojándolas a la tierra; después relata la lucha de Miguel y sus ángeles contra el dragón, que es expulsado junto con sus ángeles. La lectura cristiana tradicional relaciona las estrellas con los ángeles caídos; el capítulo no da una fecha histórica para la visión.', 'Apocalipsis 12:4, 7–9', 'lectura/?obra=rvr1909-apocalipsis&capitulo=12#pasaje-12-4', 'canonical'],
     ['durante la fundación de la tierra · visión poética', 'Los hijos de Dios celebran la fundación de la tierra', 'En la poesía de Job, Dios pregunta dónde estaba Job cuando fundaba la tierra, mientras las estrellas del alba cantaban y los hijos de Dios gritaban de alegría. La escena presenta seres celestiales presentes durante la fundación del mundo.', 'Job 38:4–7', 'lectura/?obra=rvr1909-job&capitulo=38', 'origins'],
     ['cronología tradicional · 4000 a. C.', 'Creación del mundo y del ser humano', 'Génesis abre con la creación de la tierra y de la humanidad.', 'Génesis 1–2', 'lectura/?obra=rvr1909-genesis&capitulo=1', 'origins'],
@@ -179,7 +180,7 @@ if (timelineTrack) {
     ['cronología tradicional · 2500 a. C.', 'Ciento cincuenta días de inundación', 'Las aguas prevalecen con fuerza sobre la Tierra durante ciento cincuenta días, mientras el Arca flota sobre el océano global del relato.', 'Génesis 7:17–24; 8:1–5', 'lectura/?obra=rvr1909-genesis&capitulo=8#pasaje-8-1', 'origins'],
     ['cronología tradicional · después del diluvio', 'El primer altar y el pacto del arcoíris', 'Noé edifica un altar y ofrece animales limpios. Dios promete no volver a destruir toda vida con un diluvio y establece el arcoíris como señal eterna del pacto.', 'Génesis 8:20–22; 9:8–17', 'lectura/?obra=rvr1909-genesis&capitulo=9#pasaje-9-8', 'origins'],
     ['tradición apocalíptica posterior · 1 Enoc 15', 'Los espíritus de los gigantes salen de las aguas', 'Enoc explica que los gigantes nacidos de espíritus y seres humanos serían llamados espíritus malignos y permanecerían en la tierra: «Y ahora, los gigantes que han sido engendrados de los espíritus y de la carne, serán llamados espíritus malignos en la tierra, y su morada estará sobre la tierra... Los espíritus de los gigantes oprimen, corrompen, atacan, pelean y causan destrucción en la tierra...» (1 Enoc 15:8–11). Génesis 6:4 dice: «Había gigantes en la tierra en aquellos días, y también después que se llegaron los hijos de Dios a las hijas de los hombres...»', '1 Enoc 15:8–11 · Génesis 6:4', 'lectura/?obra=1-enoc-es&capitulo=15', 'apocryphal'],
-    ['cronología tradicional · 2300 a. C.', 'La torre de Babel', 'Génesis cuenta que Dios confundió las lenguas y dispersó a los pueblos.', 'Génesis 11:1–9', 'lectura/?obra=rvr1909-genesis&capitulo=11', 'origins'],
+    ['cronología tradicional · 2300 a. C.', 'La torre de Babel', 'El pueblo quiso hacerse un nombre y empezó a construir una torre que llegara al cielo. Una interpretación del relato ve en ese gesto el desafío de un pueblo que se creía más fuerte que Dios y quiso alcanzarlo. Génesis cuenta que Dios confundió sus lenguas y los dispersó.', 'Génesis 11:1–9', 'lectura/?obra=rvr1909-genesis&capitulo=11', 'origins'],
     ['2.º milenio a. C. · fecha tradicional', 'El llamado de Abraham', 'Dios llama a Abraham, promete dar esa tierra a su descendencia y anuncia que por medio de él serán bendecidas todas las familias de la tierra.', 'Génesis 12:1–9; 13:14–17', 'lectura/?obra=rvr1909-genesis&capitulo=12', 'patriarchs'],
     ['2.º milenio a. C. · fecha tradicional', 'Lot recibe a los dos ángeles', 'Dos ángeles llegan a Sodoma al anochecer. Lot los recibe en su casa y les prepara una comida.', 'Génesis 19:1–3', 'lectura/?obra=rvr1909-genesis&capitulo=19#pasaje-19-1', 'patriarchs'],
     ['2.º milenio a. C. · fecha tradicional', 'Los ángeles ciegan a los hombres de Sodoma', 'Cuando los hombres de la ciudad rodean la casa e intentan entrar, los visitantes los hieren con ceguera para proteger a Lot y a su familia.', 'Génesis 19:4–11', 'lectura/?obra=rvr1909-genesis&capitulo=19#pasaje-19-4', 'patriarchs'],
@@ -195,16 +196,16 @@ if (timelineTrack) {
     ['c. 1250 a. C. · cronología tradicional', 'Juicio contra los dioses de Egipto', 'Éxodo declara que YHWH ejecutará juicio contra «todos los dioses de Egipto». El pasaje no los identifica con los setenta elohim de Deuteronomio 32.', 'Éxodo 12:12', 'lectura/?obra=rvr1909-exodo&capitulo=12', 'exodus'],
     ['c. 1250 a. C. · cronología tradicional', 'La institución de la Pascua', 'La cena pascual conmemora la liberación de Egipto. Tras la muerte de los primogénitos, el faraón decide expulsar a los israelitas.', 'Éxodo 12:1–32', 'lectura/?obra=rvr1909-exodo&capitulo=12', 'exodus'],
     ['c. 1250 a. C. · cronología tradicional', 'Moisés abre el mar Rojo', 'Israel cruza entre las aguas y escapa de la persecución egipcia.', 'Éxodo 14:15–31', 'lectura/?obra=rvr1909-exodo&capitulo=14', 'exodus'],
-    ['c. 1250 a. C. · después del mar Rojo, antes del Sinaí', 'La Roca de Moisés', 'El pueblo protesta por sed; Dios le ordena a Moisés golpear la roca en Horeb (Refidim) y sale agua, saciando la sed de todo el pueblo.', 'Éxodo 17:1–7', 'lectura/?obra=rvr1909-exodo&capitulo=17', 'exodus'],
+    ['c. 1250 a. C. · después del mar Rojo, antes del Sinaí', 'Moisés golpea la roca en Refidim', 'El pueblo protesta por sed; Dios le ordena a Moisés golpear la roca en Horeb (Refidim) y sale agua, saciando la sed de todo el pueblo.', 'Éxodo 17:1–7', 'lectura/?obra=rvr1909-exodo&capitulo=17', 'exodus'],
     ['c. 1250 a. C. · cronología tradicional', 'Los Diez Mandamientos en el Sinaí', 'Moisés recibe las palabras de la alianza en el monte Sinaí.', 'Éxodo 20:1–17', 'lectura/?obra=rvr1909-exodo&capitulo=20', 'exodus'],
     ['c. 1250 a. C. · cronología tradicional', 'El becerro de oro', 'Mientras Moisés pasa cuarenta días en la cumbre, el pueblo fabrica un becerro de oro y comienza a adorarlo como a un dios. Al bajar, Moisés rompe las tablas de la Ley por indignación y destruye el becerro.', 'Éxodo 32:1–20', 'lectura/?obra=rvr1909-exodo&capitulo=32', 'exodus'],
     ['c. 1250 a. C. · cronología tradicional', 'El Tabernáculo', 'Dios escribe las segundas tablas de la Ley y el rostro de Moisés resplandece al bajar del monte. Luego, Israel edifica el santuario móvil según los planos celestiales.', 'Éxodo 34–40', 'lectura/?obra=rvr1909-exodo&capitulo=34', 'exodus'],
     ['c. 1250 a. C. · cronología tradicional', 'El informe de los diez espías', 'Diez espías, entre ellos Gadiel y Ammiel, traen un informe pesimista que atemoriza al pueblo; solo Josué y Caleb confían en Dios. Según Números, los diez que difundieron el mal informe mueren por una plaga.', 'Números 13:1–14:38', 'lectura/?obra=rvr1909-numeros&capitulo=13', 'exodus'],
     ['c. 1250 a. C. · cuarenta años en el desierto', 'Israel vaga por el desierto', 'Por su incredulidad y rechazo a entrar en la tierra, Dios sentencia a esa generación adulta a vagar cuarenta años por el desierto, hasta que muera; Josué y Caleb sí entrarán.', 'Números 14:26–35', 'lectura/?obra=rvr1909-numeros&capitulo=14', 'exodus'],
-    ['c. 1230 a. C. · desierto de Zin', 'Moisés golpea la roca en Meribá', 'El pueblo vuelve a quejarse por falta de agua. Dios le ordena a Moisés hablarle a la roca, pero él, frustrado y enojado, la golpea dos veces con su vara. Brota agua en abundancia; Dios comunica a Moisés y Aarón que no conducirán al pueblo a la Tierra Prometida.', 'Números 20:1–13', 'lectura/?obra=rvr1909-numeros&capitulo=20', 'exodus'],
+    ['hacia el final de la travesía · Cades, desierto de Zin', 'Moisés golpea la roca en Meribá', 'Años después del episodio de Refidim (Éxodo 17), el pueblo vuelve a quedarse sin agua en Cades. Esta vez Dios le pide a Moisés que le hable a la roca, pero Moisés la golpea dos veces con su vara. Brota agua en abundancia; Dios comunica a Moisés y Aarón que no conducirán al pueblo a la Tierra Prometida.', 'Números 20:1–13', 'lectura/?obra=rvr1909-numeros&capitulo=20', 'exodus'],
     ['c. 1208 a. C. · año 5 de Merneptah', 'Israel aparece en la estela de Merneptah', 'La estela fue descubierta en Tebas, Egipto, y se erigió durante el reinado de Merneptah. Su inscripción menciona a Israel en el contexto de una campaña en Canaán; no documenta que Israel visitara Egipto en 1208 a. C. Es la referencia extrabíblica más antigua conocida al nombre Israel y suele fecharse en torno a ese año.', 'Estela de Merneptah · texto y contexto', 'https://www.posenlibrary.com/entry/stela-merneptah', 'context'],
     ['c. 1200 a. C. · muerte de Moisés', 'Moisés contempla la Tierra Prometida y muere', 'Dios le muestra a Moisés la Tierra Prometida desde lejos. Moisés muere a los 120 años, y Dios mismo guarda su cuerpo en un lugar secreto; nadie conoce su sepultura.', 'Deuteronomio 34:1–7', 'lectura/?obra=rvr1909-deuteronomio&capitulo=34', 'judges'],
-    ['c. 1200 a. C. · cronología tradicional', 'El cruce del río Jordán', 'Tras la muerte de Moisés, Josué asume el liderazgo de Israel. Las aguas del Jordán se detienen cuando los sacerdotes que cargan el Arca del Pacto entran en el río, y el pueblo cruza hacia la Tierra Prometida.', 'Josué 3–4', 'lectura/?obra=rvr1909-josue&capitulo=3', 'judges'],
+    ['después de la muerte de Moisés · entrada en Canaán', 'El cruce del río Jordán', 'El cruce del mar Rojo marcó la salida de Egipto. Tras la travesía por el desierto y la muerte de Moisés, Josué guía al pueblo en este segundo cruce, rumbo a Canaán. Las aguas del Jordán se detienen cuando los sacerdotes que cargan el Arca del Pacto entran en el río, y el pueblo cruza hacia la Tierra Prometida.', 'Josué 3–4', 'lectura/?obra=rvr1909-josue&capitulo=3', 'judges'],
     ['c. 1200 a. C. · cronología tradicional', 'La caída de Jericó', 'Israel marcha alrededor de Jericó y hace sonar las trompetas; según el relato, las murallas de la ciudad caen.', 'Josué 6', 'lectura/?obra=rvr1909-josue&capitulo=6', 'judges'],
     ['c. 1150 a. C. · cronología tradicional', 'Débora, Gedeón y Jefté', 'Los relatos reúnen líderes que juzgan y liberan a Israel en distintos conflictos.', 'Jueces 4–8; 11–12', 'lectura/?obra=rvr1909-jueces&capitulo=4', 'judges'],
     ['c. 1100 a. C. · cronología tradicional', 'Sansón', 'La historia de Sansón vincula su fuerza extraordinaria con su voto y su conflicto con los filisteos.', 'Jueces 13–16', 'lectura/?obra=rvr1909-jueces&capitulo=13', 'judges'],
@@ -236,7 +237,6 @@ if (timelineTrack) {
     ['c. 1 a. C. · fecha aproximada', 'La anunciación a María', 'Gabriel anuncia a María el nacimiento de Jesús. 1 Enoc presenta al Hijo del Hombre en una visión anterior: es un paralelo temático, no el relato de la anunciación.', 'Lucas 1:26–38 · paralelo temático: 1 Enoc 48:2–7', 'lectura/?obra=rvr1909-lucas&capitulo=1', 'jesus'],
     ['antes del nacimiento de Jesús · relato apócrifo del siglo II', 'Cristo toma la forma de Gabriel y entra en María', 'En la Epístola de los Apóstoles, Cristo explica que tomó la forma del ángel Gabriel, se apareció a María y habló con ella. María creyó; después, él entró en su cuerpo y se hizo carne. El relato presenta a Cristo como su propio mensajero durante la encarnación.', 'Epístola de los Apóstoles 13–14', 'lectura/?obra=epistle-apostles-es&capitulo=14', 'jesus', 'assets/timeline/encarnacion-gabriel-maria-v1.png'],
     ['11 de septiembre de 1 a. C. · hipótesis', 'Jesús bebé', 'Mateo y Lucas sitúan el nacimiento de Jesús en Belén y narran sus primeros años. La fecha exacta es una hipótesis, no una fecha establecida por los Evangelios.', 'Lucas 2:1–20 · Mateo 1:18–25', 'lectura/?obra=rvr1909-lucas&capitulo=2', 'jesus'],
-    ['genealogías de Jesús · comparación de relatos', 'Mateo y Lucas trazan linajes diferentes', 'Mateo 1 va de Abraham a Jesús y pasa por David y Salomón; Lucas 3 recorre la ascendencia desde Jesús hasta Adán y Dios, pasando por David y Natán. Mateo llama Jacob al padre de José; Lucas lo vincula con Heli. Juan no presenta una genealogía humana: su prólogo habla del Verbo preexistente. Son genealogías distintas. También hay una tensión cronológica entre el nacimiento bajo Herodes en Mateo y el censo de Quirinio en Lucas; se explica en la comparación enlazada.', 'Mateo 1:1–17; Lucas 3:23–38; Juan 1:1–18', 'seccion.html?tema=biblia-manipulada#genealogias-jesus', 'jesus'],
     ['infancia de Jesús · relato de Mateo', 'Huida a Egipto', 'Un ángel advierte a José en sueños que Herodes buscará al niño para matarlo. José sale de noche con María y Jesús rumbo a Egipto.', 'Mateo 2:13–15', 'lectura/?obra=rvr1909-mateo&capitulo=2#pasaje-2-13', 'jesus'],
     ['después de la huida · relato de Mateo', 'La matanza de los niños de Belén', 'Mateo cuenta que Herodes, al ver que los magos no regresaban, ordenó matar en Belén a los niños de dos años o menos, según el tiempo que había averiguado. El relato sitúa la huida de la familia antes de la matanza.', 'Mateo 2:16–18', 'lectura/?obra=rvr1909-mateo&capitulo=2#pasaje-2-16', 'jesus'],
     ['después de la muerte de Herodes · relato de Mateo', 'Regreso a Nazaret', 'Después de la muerte de Herodes, un ángel indica a José que vuelva con María y Jesús. Por temor a Arquelao, la familia se establece en Nazaret, en Galilea.', 'Mateo 2:19–23', 'lectura/?obra=rvr1909-mateo&capitulo=2#pasaje-2-19', 'jesus'],
@@ -309,7 +309,7 @@ if (timelineTrack) {
     ['c. 593 a. C. · visión profética', 'Ezequiel ve la gloria de Dios', 'Sobre la expansión aparece la semejanza de un trono y, sobre él, una figura con apariencia humana rodeada de resplandor; Ezequiel cae rostro en tierra ante la visión.', 'Ezequiel 1:26–28', 'lectura/?obra=rvr1909-ezequiel&capitulo=1#pasaje-1-26', 'canonical', 'assets/linea-tiempo/ezequiel-trono.png'],
     ['siglo 6 a. C. · visión profética', 'Daniel ve al Anciano de Días', 'Daniel contempla al Anciano de Días sentado en un trono de fuego y ve venir con las nubes a una figura como hijo de hombre para recibir dominio eterno.', 'Daniel 7:9–14', 'lectura/?obra=rvr1909-daniel&capitulo=7#pasaje-7-9', 'canonical', 'assets/linea-tiempo/daniel-anciano-dias.png'],
     ['visión apocalíptica', 'Juan ve el trono y al Cordero', 'Juan contempla una puerta abierta en el cielo, un trono rodeado de un arco iris y al Cordero en pie ante Dios. No se sabe cuándo ni cómo murió: una tradición antigua sitúa sus últimos años en Éfeso, pero no prueba el modo de su muerte. Jesús le dijo a Pedro: «Si quiero que él quede hasta que yo venga, ¿qué a ti?»; la frase alimentó la tradición sobre la permanencia de Juan, pero no afirma que fuera inmortal.', 'Apocalipsis 4:1–6; 5:6–10 · Juan 21:20–23 · Eusebio III, 1', 'lectura/?obra=rvr1909-apocalipsis&capitulo=4#pasaje-4-2', 'canonical', 'assets/linea-tiempo/trono-cordero.png'],
-    ['antes del diluvio · visión de 1 Enoc', 'Dios ordena capturar a Shemihaza', 'En 1 Enoc, Dios ordena al arcángel Miguel que ate a Shemihaza y a los Vigilantes que tomaron mujeres humanas. Deben permanecer encadenados hasta el día del juicio.', '1 Enoc 10:11–14', 'lectura/?obra=1-enoc-es&capitulo=10', 'apocryphal', 'assets/enoc/vigilantes.jpg'],
+    ['antes del diluvio · visión de 1 Enoc', 'Dios ordena capturar a Shemihaza', 'En 1 Enoc, Dios ordena al arcángel Miguel que ate a Shemihaza y a los Vigilantes que tomaron mujeres humanas. Deben permanecer encadenados hasta el día del juicio.', '1 Enoc 10:11–14', 'lectura/?obra=1-enoc-es&capitulo=10', 'apocryphal', 'assets/timeline/miguel-captura-shemihaza.jpg'],
     ['antes del diluvio · Génesis', 'La violencia se extiende por la tierra', 'Génesis describe una humanidad entregada a la maldad y la violencia antes del diluvio. El versículo 5 dice: «Y vio Jehová que la maldad de los hombres era mucha en la tierra, y que todo designio de los pensamientos del corazón de ellos era de continuo solamente el mal».', 'Génesis 6:5–13', 'lectura/?obra=rvr1909-genesis&capitulo=6#pasaje-6-5', 'canonical', 'assets/timeline/generacion-violencia.png']
   ];
   // Doce originales y Matías, elegido en lugar de Judas: trece personas en total.
@@ -424,6 +424,25 @@ if (timelineTrack) {
       link.textContent = label;
       card.append(link);
     };
+    if (item[1] === 'La creación del firmamento') {
+      const badge = card.querySelector('.source-badge');
+      badge.className = 'source-badge context';
+      badge.textContent = 'Relatos de creación';
+      const parallels = [
+        ['Egipto', 'Shu mantiene separados a Nut, el cielo, y Geb, la tierra.', 'https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html', 'Shu, Geb y Nut · UCL'],
+        ['Tradición nórdica', 'Odín, Vili y Vé forman el cielo con el cráneo de Ymir.', 'https://seidrloom.com/texts/gylfaginning/', 'Gylfaginning 8']
+      ];
+      parallels.forEach(([tradition, description, href, label]) => {
+        const paragraph = document.createElement('p');
+        paragraph.className = 'timeline-description';
+        const name = document.createElement('strong');
+        name.textContent = tradition;
+        paragraph.append(name, `. ${description}`);
+        card.append(paragraph);
+        addReference(href, label);
+      });
+      addReference('seccion.html?tema=todas-las-religiones#el-firmamento', 'Comparar en Todas las Religiones');
+    }
     if (item[1] === 'Las naciones y los hijos de Dios') addReference('lectura/?obra=rvr1909-genesis&capitulo=10', 'Génesis 10 · tabla de las naciones');
     if (item[1] === 'La cruz, los poderes y Pentecostés') addReference('lectura/?obra=rvr1909-hechos&capitulo=2#pasaje-2-1', 'Hechos 2:1–11 · Pentecostés');
     if (item[1] === 'Nacimiento de Ezequiel') {
@@ -493,7 +512,7 @@ if (timelineTrack) {
   moveOrderAfter('La Traición y el Arresto', 'La última cena y el arresto');
   insertRequestedBefore('La Traición y el Arresto', ['Jesús revela a Judas su papel']);
   insertRequestedBefore('Crucifixión y muerte de Jesús', ['María Magdalena, María y Juan junto a la cruz']);
-  insertRequestedBefore('Pentecostés', ['El beso de María Magdalena a Jesús según el Evangelio de Felipe']);
+  insertRequestedBefore('El Lavatorio de los Pies', ['El beso de María Magdalena a Jesús según el Evangelio de Felipe']);
   insertRequestedBefore('Pentecostés', ['Las Apariciones post-Resurrección']);
   moveOrderBefore('Las Apariciones post-Resurrección', 'El Resucitado en María Magdalena y Nag Hammadi');
   insertRequestedBefore('Isaías y Emanuel', ['Isaías ve al Señor en el Templo', 'Los Querubines de Ezequiel', 'Las ruedas centelleantes de Ezequiel', 'Ezequiel ve la gloria de Dios', 'Daniel ve al Anciano de Días']);
@@ -534,7 +553,6 @@ if (timelineTrack) {
   moveOrderAfter('Jesús sale del sepulcro sostenido por dos seres celestiales', 'Los guardias quedan aterrados');
   moveOrderAfter('Los hijos de Simeón ven la luz en el Hades', 'Jesús sale del sepulcro sostenido por dos seres celestiales');
   moveOrderAfter('Los discípulos tocan a Jesús para comprobar que no es un fantasma', 'Los hijos de Simeón ven la luz en el Hades');
-  moveOrderBefore('El beso de María Magdalena a Jesús según el Evangelio de Felipe', 'Crucifixión y muerte de Jesús');
   moveOrderBefore('Simeón carga al niño Jesús', 'Relatos del niño Jesús');
   moveOrderAfter('Evangelio de Nicodemo', 'Muerte de Judas Iscariote');
   moveOrderAfter('Carino y Leucio, testigos del descenso', 'Evangelio de Nicodemo');
@@ -573,9 +591,11 @@ if (timelineTrack) {
     'La vid del Edén según 3 Baruc': ['assets/timeline/3-baruc-vid-edén.png', 'Samael planta una vid en el jardín del Edén, según la tradición apócrifa de 3 Baruc'],
     'Lamec consulta a Enoc por el nacimiento de Noé': ['assets/timeline/rollo-lamec-enoc.png', 'Lamec y Bathenosh contemplan al recién nacido Noé mientras Enoc aparece al fondo, según el Génesis Apócrifo'],
     'La tierra caótica y el Espíritu sobre las aguas': ['assets/timeline/caos-aguas-genesis-1.jpg', 'Oscuridad sobre las aguas primordiales y una presencia luminosa que se mueve sobre ellas, ilustración de Génesis 1:1–2'],
+    'La creación del firmamento': ['assets/paralelismos/religiones-firmamento-v2.jpg', 'Una bóveda celeste azul separa el mar y la tierra de las aguas superiores'],
     'Satanás y un tercio de los ángeles caen a la tierra': ['assets/extintos/angeles-caidos-v2.jpg', 'Satanás y una multitud de ángeles caen hacia la tierra, representación artística inspirada en Apocalipsis 12'],
     'Los hijos de Dios celebran la fundación de la tierra': ['assets/timeline/hijos-dios-fundacion-tierra.jpg', 'Hijos de Dios celebran mientras contemplan la tierra durante su fundación, representación poética de Job 38'],
     'Creación del mundo y del ser humano': ['assets/timeline/creacion-tierra.jpg', 'La tierra recién formada emerge bajo una luz dorada, representación artística de Génesis 1'],
+    'Los hijos e hijas de Adán y Eva': ['assets/timeline/familia-adan-eva.jpg', 'Adán y Eva junto a sus hijos e hijas a orillas de un arroyo al amanecer, representación artística'],
     'Pentecostés': ['assets/timeline/pentecostes-espiritu-santo.jpg', 'El Espíritu Santo desciende como lenguas de fuego sobre los discípulos reunidos en Jerusalén'],
     'Las naciones y los hijos de Dios': ['assets/timeline/deuteronomio-naciones-elohim.jpg', 'Pueblos de la antigüedad bajo un consejo celestial, imagen interpretativa inspirada en Deuteronomio 32'],
     'El juicio del consejo divino': ['assets/timeline/salmo-82-consejo-divino.jpg', 'Una figura divina juzga a la asamblea celestial, representación poética de Salmo 82'],
@@ -609,7 +629,7 @@ if (timelineTrack) {
     'Lot recibe a los dos ángeles': ['assets/timeline/lot-recibe-angeles.png', 'Lot recibe en su casa a los dos ángeles que llegaron a Sodoma'],
     'Los ángeles ciegan a los hombres de Sodoma': ['assets/timeline/angeles-ciegan-sodoma.png', 'Los ángeles protegen a Lot y ciegan a los hombres que intentan entrar en su casa'],
     'La prueba de Abraham e Isaac': ['assets/timeline/abraham-prueba-isaac.jpg', 'En el monte Moriah, un ángel detiene a Abraham e Isaac está a salvo; un carnero aparece entre las ramas para el sacrificio'],
-    'El diseño exacto del Arca': ['assets/linea-tiempo/noe-planos-arca.png', 'Noé recibe los planos y las medidas exactas del Arca'],
+    'El diseño exacto del Arca': ['assets/linea-tiempo/noe-planos-arca-v2.jpg', 'Noé recibe los planos y las medidas exactas del Arca'],
     'Décadas de trabajo y advertencia': ['assets/linea-tiempo/noe-construccion.png', 'Noé construye el Arca durante décadas'],
     'La recolección de las especies': ['assets/linea-tiempo/noe-animales.png', 'Parejas de animales se reúnen junto al Arca'],
     'El ingreso de la familia de Noé': ['assets/linea-tiempo/noe-familia-arca.png', 'La familia de Noé entra en el Arca'],
@@ -670,7 +690,7 @@ if (timelineTrack) {
     'La zarza ardiente': ['assets/timeline/zarza-ardiente.jpg', 'Moisés se acerca a la zarza que arde sin consumirse en el desierto'],
     'La institución de la Pascua': ['assets/timeline/institucion-pascua.jpg', 'Una familia israelita comparte la cena de Pascua dentro de su casa en Egipto'],
     'Moisés abre el mar Rojo': ['assets/timeline/moises-mar-rojo.png', 'Moisés extiende su vara mientras Israel cruza el mar Rojo'],
-    'La Roca de Moisés': ['assets/timeline/roca-moises-linea.png', 'Moisés hace brotar agua de una roca en el desierto'],
+    'Moisés golpea la roca en Refidim': ['assets/timeline/roca-moises-linea.png', 'Moisés hace brotar agua de una roca en el desierto'],
     'Débora, Gedeón y Jefté': ['assets/timeline/jueces-israel.jpg', 'Débora aconseja al pueblo mientras Gedeón reúne a los israelitas'],
     'Rut y Noemí': ['assets/timeline/rut-noemi.jpg', 'Rut acompaña a Noemí por un camino entre los campos de Belén'],
     'El llamado de Samuel': ['assets/timeline/samuel-llamado.jpg', 'Samuel escucha la llamada divina durante la noche en el santuario de Silo'],
@@ -727,7 +747,7 @@ if (timelineTrack) {
     'Daniel mata al dragón en Babilonia': ['assets/linea-tiempo/daniel-mata-dragon.jpg', 'Ilustración artística de Daniel matando al dragón adorado en Babilonia, según Bel y el Dragón'],
     'Jesús alarga la madera para José': ['assets/linea-tiempo/jesus-alarga-madera.png', 'Jesús niño alarga una pieza de madera para igualarla con otra, según la Infancia de Tomás'],
     'Juan ve el trono y al Cordero': ['assets/linea-tiempo/trono-cordero.png', 'Juan contempla el trono celestial y al Cordero'],
-    'Dios ordena capturar a Shemihaza': ['assets/enoc/vigilantes.jpg', 'El arcángel Miguel encadena a Shemihaza y a los Vigilantes según 1 Enoc'],
+    'Dios ordena capturar a Shemihaza': ['assets/timeline/miguel-captura-shemihaza.jpg', 'El arcángel Miguel encadena a Shemihaza y a los Vigilantes según 1 Enoc'],
     'La violencia se extiende por la tierra': ['assets/timeline/generacion-violencia.png', 'La violencia se extiende entre los seres humanos antes del diluvio'],
     'Simeón carga al niño Jesús': ['assets/timeline/simeon-templo.jpg', 'Simeón sostiene al niño Jesús en el Templo mientras María y José observan'],
     'Evangelio de Nicodemo': ['assets/timeline/jesus-descenso.png', 'Cristo desciende al Hades según el Evangelio de Nicodemo'],
@@ -811,7 +831,7 @@ if (timelineTrack) {
     const item = milestones.find(row => row[1] === title) || extra.find(row => row[1] === title) || requestedTimelineEvents.find(row => row[1] === title);
     return item?.[5] || (title.includes('Noé') ? 'origins' : title.includes('Abraham') || title.includes('Jacob') || title.includes('José') ? 'patriarchs' : title.includes('Moisés') ? 'exodus' : title.includes('Jesús') || title.includes('Pasión') || title.includes('Resurrección') ? 'jesus' : 'church');
   };
-  const hiddenTimelineTitles = new Set(['El mundo del Segundo Templo']);
+  const hiddenTimelineTitles = new Set(['El mundo del Segundo Templo', 'Resurrección de Jesús']);
   const ordered = [];
   order.forEach(item => {
     if (hiddenTimelineTitles.has(item[1])) return;
