@@ -233,12 +233,14 @@ root.querySelectorAll('thead th[data-col]').forEach(heading => heading.addEventL
 render();
 
 const chronology = root.querySelector('#catalog-chronology-books');
-const chronologicalTitles = ['Isaías', 'Génesis', '1 Juan', 'El Libro Secreto de Juan (Apócrifo de Juan)', 'Evangelio de Felipe'];
-const chronologyRows = chronologicalTitles.map(title => rows.find(row => nameOf(row) === title)).filter(Boolean);
-chronology.innerHTML = chronologyRows.map(row => {
+const chronologyRows = rows
+  .filter(row => !row._hidden)
+  .map(row => ({ row, start: dateInterval(row['Fecha aproximada'])?.[0] ?? Infinity }))
+  .sort((a, b) => a.start - b.start);
+chronology.innerHTML = chronologyRows.map(({ row }) => {
   const title = escapeHtml(nameOf(row));
   const readerHref = row._texto ? `lectura/?obra=${encodeURIComponent(row._texto)}` : '';
-  return `<li><strong>${readerHref ? `<a href="${readerHref}">${title}</a>` : title}</strong>
-    <span>${escapeHtml(row['Fecha aproximada'])}</span></li>`;
+  return `<li class="timeline-event"><strong>${readerHref ? `<a href="${readerHref}">${title}</a>` : title}</strong>
+    <span>${escapeHtml(row['Fecha aproximada'] || 'Sin fecha registrada')}</span></li>`;
 }).join('');
 chronology.closest('section').hidden = chronologyRows.length === 0;

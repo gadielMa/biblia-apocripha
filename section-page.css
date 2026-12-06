@@ -426,10 +426,8 @@ td:nth-child(2) { min-width: 280px; }
 .text-status { display: block; color: var(--muted); font-size: .75rem; font-weight: 500; }
 .empty { padding: 1rem; }
 .catalog-chronology { margin-top: 2.5rem; }
-.catalog-chronology ol { margin: 1rem 0 0 .5rem; padding: 0; list-style: none; }
-.catalog-chronology li { position: relative; padding: 0 0 1rem 1.25rem; border-left: 2px solid var(--line); }
-.catalog-chronology li:last-child { padding-bottom: 0; border-color: transparent; }
-.catalog-chronology li::before { position: absolute; inset: .5rem auto auto -.35rem; width: .6rem; height: .6rem; border-radius: 50%; background: var(--rust); content: ""; }
+.catalog-chronology .timeline-track { margin: 0; padding: 0; list-style: none; }
+.catalog-chronology .timeline-event { flex-basis: clamp(12rem, 65vw, 17rem); padding: .85rem; }
 .catalog-chronology li span { display: block; color: var(--muted); }
 .home-page .site-footer { margin-top: 3rem; }
 
