@@ -425,6 +425,12 @@ td:nth-child(2) { min-width: 280px; }
 .canon-boundary td { min-width: 0; padding: .28rem .65rem; border-block: 1px solid #b9c8d8; background: #dfe8f1; color: #334e68; font-size: .82rem; font-weight: 800; line-height: 1.2; text-align: center; }
 .text-status { display: block; color: var(--muted); font-size: .75rem; font-weight: 500; }
 .empty { padding: 1rem; }
+.catalog-chronology { margin-top: 2.5rem; }
+.catalog-chronology ol { margin: 1rem 0 0 .5rem; padding: 0; list-style: none; }
+.catalog-chronology li { position: relative; padding: 0 0 1rem 1.25rem; border-left: 2px solid var(--line); }
+.catalog-chronology li:last-child { padding-bottom: 0; border-color: transparent; }
+.catalog-chronology li::before { position: absolute; inset: .5rem auto auto -.35rem; width: .6rem; height: .6rem; border-radius: 50%; background: var(--rust); content: ""; }
+.catalog-chronology li span { display: block; color: var(--muted); }
 .home-page .site-footer { margin-top: 3rem; }
 
 @media (max-width: 600px) {

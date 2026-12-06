@@ -5,11 +5,12 @@
     "Biblia Católica": "Génesis",
     "Biblia Etíope": "Génesis",
     "BIBLIOTECA": "",
-    "Fecha aproximada": "siglo X–VI a.C.",
+    "Fecha aproximada": "siglos VI–IV a.C. (parte de la redacción; materiales anteriores)",
     "Idioma original": "Hebreo",
-    "Resumen": "Orígenes del mundo, humanidad, pecado, patriarcas (Abraham, Isaac, Jacob) y José en Egipto. Enfatiza creación, pacto ypromesas",
+    "Resumen": "Orígenes del mundo, humanidad, pecado, patriarcas (Abraham, Isaac, Jacob) y José en Egipto. Enfatiza creación, pacto y promesas. En 4:1–2, Adán se une a Eva, que concibe a Caín y después da a luz a Abel.",
     "_archivo": null,
-    "_tipo": null
+    "_tipo": null,
+    "_fuente": "https://www.sefaria.org/Genesis.4.1?lang=bi"
   },
   {
     "Grupo": "Torá / Antiguo Testamento",
@@ -269,11 +270,12 @@
     "Biblia Católica": "Isaías",
     "Biblia Etíope": "Isaías",
     "BIBLIOTECA": "",
-    "Fecha aproximada": "siglo VIII–VI a.C.",
+    "Fecha aproximada": "desde el siglo VIII a.C. (cap. 34 posiblemente exílico o posexílico)",
     "Idioma original": "Hebreo",
-    "Resumen": "Juicio, resurrección, Siervo Sufriente y esperanza mesiánica",
+    "Resumen": "Juicio, resurrección, Siervo Sufriente y esperanza mesiánica. En 34:14 aparece lilit entre las criaturas de las ruinas de Edom. Algunas Biblias traducen el término con un nombre de animal nocturno.",
     "_archivo": null,
-    "_tipo": null
+    "_tipo": null,
+    "_fuente": "https://www.sefaria.org/Isaiah.34.14?lang2=en&with=Translations"
   },
   {
     "Grupo": "Antiguo Testamento",
@@ -821,11 +823,12 @@
     "Biblia Católica": "1 Juan",
     "Biblia Etíope": "1 Juan",
     "BIBLIOTECA": "",
-    "Fecha aproximada": "~90–110 d.C.",
+    "Fecha aproximada": "hacia 85–100 d.C.",
     "Idioma original": "Griego",
-    "Resumen": "Amor, luz y discernir espíritus.",
+    "Resumen": "Amor, luz y discernir espíritus. En 3:10–12 describe a Caín como perteneciente al Maligno y explica el asesinato de Abel por la maldad de sus obras.",
     "_archivo": null,
-    "_tipo": null
+    "_tipo": null,
+    "_fuente": "https://www.biblegateway.com/passage/?search=1+Juan+3%3A10-12&version=RVR1960"
   },
   {
     "Grupo": "Nuevo Testamento",
@@ -1038,11 +1041,12 @@
     "Biblia Católica": "",
     "Biblia Etíope": "",
     "BIBLIOTECA": "Evangelio de Felipe",
-    "Fecha aproximada": "siglo III d.C.",
+    "Fecha aproximada": "hacia 180–250 d.C.",
     "Idioma original": "Griego (conservado en copto)",
-    "Resumen": "Texto gnóstico valentiniano (s. II-III) con dichos y reflexiones sobre sacramentos (especialmente el matrimonio espiritual), la unidad y el rol de María Magdalena como compañera de Jesús. No narra una vida de Jesús.",
+    "Resumen": "Texto gnóstico valentiniano (s. II-III) con dichos y reflexiones sobre sacramentos (especialmente el matrimonio espiritual), la unidad y el rol de María Magdalena como compañera de Jesús. No narra una vida de Jesús. En NHC II 61,5–10 afirma expresamente que Caín es hijo de la serpiente y vincula su concepción con el asesinato de Abel.",
     "_archivo": "pdfs/evangelio-felipe.pdf",
-    "_tipo": "pdf"
+    "_tipo": "pdf",
+    "_fuente": "https://www.biblicalrecord.com/drc/gospel-of-philip/61/"
   },
   {
     "Grupo": "Evangelios Gnósticos / Nag Hammadi",
@@ -1703,13 +1707,14 @@
     "Biblia Católica": "",
     "Biblia Etíope": "",
     "BIBLIOTECA": "El Libro Secreto de Juan (Apócrifo de Juan)",
-    "Fecha aproximada": "siglo II d.C.",
+    "Fecha aproximada": "hacia 150–225 d.C.",
     "Idioma original": "Copto (orig. griego)",
-    "Resumen": "Revelación gnóstica del Salvador a Juan sobre Barbelo, Yaldabaot y el despertar espiritual. En la edición local, 15:9 afirma que el Salvador los hizo comer del árbol; 17:1 presenta su aparición como un águila para instruir y despertar a Adán y Eva. Es una reinterpretación gnóstica del Edén, distinta de Génesis.",
+    "Resumen": "Revelación gnóstica del Salvador a Juan sobre Barbelo, Yaldabaot y el despertar espiritual. En la edición local, 15:9 afirma que el Salvador los hizo comer del árbol; 17:1 presenta su aparición como un águila para instruir y despertar a Adán y Eva. Es una reinterpretación gnóstica del Edén, distinta de Génesis. En 17:6–9 de la edición local, Yaldabaot engendra con Eva a dos hijos que reciben los nombres de Caín y Abel.",
     "_archivo": null,
     "_tipo": null,
     "_estado_texto": "Texto completo · traducción de trabajo",
-    "_texto": "apocryphon-john-es"
+    "_texto": "apocryphon-john-es",
+    "_fuente": "https://www.gnosis.org/naghamm/apocjn-long.html"
   },
   {
     "Grupo": "Evangelios judeocristianos",

@@ -6,7 +6,7 @@ const body = root.querySelector('#tbody');
 const empty = root.querySelector('#empty');
 const textResults = root.querySelector('#text-results');
 const textResultsContent = root.querySelector('#text-results-content');
-const [dataResponse, worksResponse] = await Promise.all([fetch('data.json?v=54'), fetch('textos/catalog.json?v=54')]);
+const [dataResponse, worksResponse] = await Promise.all([fetch('data.json?v=55'), fetch('textos/catalog.json?v=54')]);
 if (!dataResponse.ok || !worksResponse.ok) throw new Error('No se pudo cargar el catálogo');
 const rows = await dataResponse.json();
 const works = await worksResponse.json();
@@ -178,9 +178,11 @@ function canonBoundaries(row) {
 
 function renderRow(row) {
   const readerHref = row._texto ? `lectura/?obra=${encodeURIComponent(row._texto)}` : '';
+  const sourceHref = row._fuente?.startsWith('https://') ? row._fuente : '';
+  const sourceLink = sourceHref ? `<small class="text-status"><a href="${escapeHtml(sourceHref)}" target="_blank" rel="noopener noreferrer" aria-label="Consultar fuente de ${escapeHtml(nameOf(row))}">Consultar fuente</a></small>` : '';
   const rowHtml = `<tr${readerHref ? ` class="catalog-reader-row" data-reader-href="${escapeHtml(readerHref)}" tabindex="0" role="link" aria-label="Abrir ${escapeHtml(nameOf(row))}"` : ''}>
     <td class="catalog-name">${readerHref ? `<a href="${escapeHtml(readerHref)}">${escapeHtml(nameOf(row))}</a>` : escapeHtml(nameOf(row))}${row._estado_texto ? `<small class="text-status">${escapeHtml(row._estado_texto)}</small>` : ''}</td>
-    <td>${escapeHtml(row.Resumen || '')}</td>
+    <td>${escapeHtml(row.Resumen || '')}${sourceLink}</td>
     <td>${escapeHtml(row.Grupo || '')}</td>
     <td>${renderDate(row['Fecha aproximada'])}</td>
     <td>${escapeHtml(row['Idioma original'] || '')}</td>
@@ -217,7 +219,7 @@ body.addEventListener('click', event => {
 });
 body.addEventListener('keydown', event => {
   const row = event.target.closest('.catalog-reader-row');
-  if (!row || !['Enter', ' '].includes(event.key)) return;
+  if (event.target !== row || !['Enter', ' '].includes(event.key)) return;
   event.preventDefault();
   location.href = row.dataset.readerHref;
 });
@@ -229,3 +231,14 @@ root.querySelectorAll('thead th[data-col]').forEach(heading => heading.addEventL
   render();
 }));
 render();
+
+const chronology = root.querySelector('#catalog-chronology-books');
+const chronologicalTitles = ['Isaías', 'Génesis', '1 Juan', 'El Libro Secreto de Juan (Apócrifo de Juan)', 'Evangelio de Felipe'];
+const chronologyRows = chronologicalTitles.map(title => rows.find(row => nameOf(row) === title)).filter(Boolean);
+chronology.innerHTML = chronologyRows.map(row => {
+  const title = escapeHtml(nameOf(row));
+  const readerHref = row._texto ? `lectura/?obra=${encodeURIComponent(row._texto)}` : '';
+  return `<li><strong>${readerHref ? `<a href="${readerHref}">${title}</a>` : title}</strong>
+    <span>${escapeHtml(row['Fecha aproximada'])}</span></li>`;
+}).join('');
+chronology.closest('section').hidden = chronologyRows.length === 0;
