@@ -76,7 +76,7 @@ if (!section) {
       if (!image.hasAttribute('loading')) image.loading = 'lazy';
       if (!image.hasAttribute('decoding')) image.decoding = 'async';
     });
-    if (section.id === 'catalogo') await import('./catalog-page.mjs?v=75');
+    if (section.id === 'catalogo') await import('./catalog-page.mjs?v=76');
     if (section.id === 'calendario-jubileos') initializeCalendar();
     if (section.id === 'linea-de-tiempo') await import('./timeline-page.mjs?v=88');
     if (section.id === 'arbol-genealogico') await import('./genealogy-page.mjs?v=73');

@@ -425,9 +425,16 @@ td:nth-child(2) { min-width: 280px; }
 .canon-boundary td { min-width: 0; padding: .28rem .65rem; border-block: 1px solid #b9c8d8; background: #dfe8f1; color: #334e68; font-size: .82rem; font-weight: 800; line-height: 1.2; text-align: center; }
 .text-status { display: block; color: var(--muted); font-size: .75rem; font-weight: 500; }
 .empty { padding: 1rem; }
-.catalog-chronology { margin-top: 2.5rem; }
+.catalog-chronology { --marker-color: #64748b; margin-top: 2.5rem; }
 .catalog-chronology .timeline-track { margin: 0; padding: 0; list-style: none; }
 .catalog-chronology .timeline-event { flex-basis: clamp(12rem, 65vw, 17rem); padding: .85rem; }
+.catalog-chronology [data-category="ethiopian"] { --marker-color: #397044; }
+.catalog-chronology [data-category="apocryphal"] { --marker-color: #2563ae; }
+.catalog-chronology .timeline-event::before { background: var(--line); }
+.catalog-chronology .timeline-event::after { background: var(--marker-color); box-shadow: 0 0 0 2px var(--marker-color); }
+.catalog-chronology-key { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; padding: 0; list-style: none; }
+.catalog-chronology-key li { display: flex; align-items: center; gap: .5rem; }
+.catalog-chronology-key li::before { width: .75rem; height: .75rem; border-radius: 50%; background: var(--marker-color); content: ""; }
 .catalog-chronology li span { display: block; color: var(--muted); }
 .home-page .site-footer { margin-top: 3rem; }
 

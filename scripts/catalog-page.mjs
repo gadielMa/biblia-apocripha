@@ -238,9 +238,11 @@ const chronologyRows = rows
   .map(row => ({ row, start: dateInterval(row['Fecha aproximada'])?.[0] ?? Infinity }))
   .sort((a, b) => a.start - b.start);
 chronology.innerHTML = chronologyRows.map(({ row }) => {
+  const isApocryphal = /apócrifos|pseudoepígrafos|evangelios gnósticos|evangelios judeocristianos/i.test(row.Grupo);
+  const category = row['Biblia Etíope'] ? 'ethiopian' : isApocryphal ? 'apocryphal' : 'other';
   const title = escapeHtml(nameOf(row));
   const readerHref = row._texto ? `lectura/?obra=${encodeURIComponent(row._texto)}` : '';
-  return `<li class="timeline-event"><strong>${readerHref ? `<a href="${readerHref}">${title}</a>` : title}</strong>
+  return `<li class="timeline-event" data-category="${category}"><strong>${readerHref ? `<a href="${readerHref}">${title}</a>` : title}</strong>
     <span>${escapeHtml(row['Fecha aproximada'] || 'Sin fecha registrada')}</span></li>`;
 }).join('');
 chronology.closest('section').hidden = chronologyRows.length === 0;
