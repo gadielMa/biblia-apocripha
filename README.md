@@ -67,6 +67,8 @@ El Apocalipsis de Pedro está incorporado en sus fragmentos griego, etíope y
 testimoniales de la edición de 1924, organizados en 5 secciones y 124 pasajes.
 El Evangelio de Pedro está incorporado como el Fragmento I de la edición de
 1924, con 11 secciones y traducción automática inicial al español.
+Las Preguntas de Bartolomé, también conocidas como Evangelio de Bartolomé, están
+disponibles en los cinco capítulos de la edición inglesa de M. R. James (1924).
 1 Clemente está incorporada en 65 capítulos y 393 versículos, con traducción
 automática inicial al español.
 Los Hechos de Pablo y Tecla están incorporados en 11 capítulos y 170 versículos,

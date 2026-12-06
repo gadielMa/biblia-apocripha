@@ -296,7 +296,9 @@ if (timelineTrack) {
     ['33 d. C.', 'El Camino al Gólgota', 'Jesús carga con su cruz hacia el Gólgota; Simón de Cirene lo ayuda durante parte del trayecto.', 'Lucas 23:26–32', 'lectura/?obra=rvr1909-lucas&capitulo=23#pasaje-23-26', 'canonical', 'assets/linea-tiempo/camino-golgota.png'],
     ['33 d. C.', 'El Juicio de Jesús', 'Jesús es interrogado ante el consejo y posteriormente llevado ante el gobernador romano Poncio Pilato.', 'Marcos 14:53–65; 15:1–15', 'lectura/?obra=rvr1909-marcos&capitulo=15', 'canonical', 'assets/linea-tiempo/juicio-jesus.png'],
     ['33 d. C.', 'Jesús es azotado', 'Antes de la crucifixión, Pilato entrega a Jesús para que sea azotado; la escena se presenta aquí sin detalles gráficos.', 'Juan 19:1–3', 'lectura/?obra=rvr1909-juan&capitulo=19#pasaje-19-1', 'canonical', 'assets/linea-tiempo/azotes-jesus.png'],
+    ['Pascua · mañana de la resurrección', 'María Magdalena anuncia la resurrección a los discípulos', 'María Magdalena va a contarles a los discípulos que ha visto al Señor y les transmite lo que él le dijo. Como relato paralelo de la Pascua, Preguntas de Bartolomé comienza con Bartolomé acercándose a Jesús resucitado para pedirle que le revele los misterios del cielo.', 'Juan 20:17–18', 'lectura/?obra=rvr1909-juan&capitulo=20#pasaje-20-18', 'canonical'],
     ['33 d. C. · después de la resurrección', 'Las Apariciones post-Resurrección', 'Jesús se manifiesta a los discípulos de Emaús, a los apóstoles y, según Pablo, a más de quinientas personas.', 'Lucas 24:13–49; 1 Corintios 15:3–8', 'lectura/?obra=rvr1909-lucas&capitulo=24', 'canonical', 'assets/linea-tiempo/apariciones.png'],
+    ['Después de la resurrección · relato apócrifo', 'Jesús les muestra el abismo a los doce apóstoles', 'Ellos, todavía indecisos, le dijeron: «Señor, muéstranos el abismo, según tu promesa». Jesús les dijo: «No es bueno que vean el abismo. Sin embargo, si lo desean, conforme a mi promesa, vengan, síganme y vean». Los condujo a un lugar llamado Querubines, el lugar de la verdad. Hizo una señal a los ángeles de Occidente, la tierra se enrolló como el rollo de un libro y el abismo quedó al descubierto. Al verlo, los apóstoles cayeron rostro en tierra. Jesús los levantó y les dijo: «¿No les dije que no era bueno que vieran el abismo?». Volvió a hacer una señal a los ángeles y el abismo quedó cubierto. [Traducción del texto principal de M. R. James; el pasaje llama al grupo «los apóstoles».]', 'Preguntas de Bartolomé 3:4–9', 'lectura/?obra=questions-bartholomew&capitulo=3#pasaje-3-4', 'apocryphal'],
     ['33 d. C. · cuarenta días después', 'La Ascensión', 'Jesús asciende al cielo desde el Monte de los Olivos y deja a sus discípulos la promesa de su regreso.', 'Hechos 1:1–12', 'lectura/?obra=rvr1909-hechos&capitulo=1#pasaje-1-9', 'canonical', 'assets/linea-tiempo/ascension.png'],
     ['c. 30–33 d. C.', 'Jesús y la mujer acusada', 'Jesús detiene la condena pública y responde: “El que esté libre de pecado, que arroje la primera piedra”. El relato llama a la misericordia y al arrepentimiento.', 'Juan 8:1–11', 'lectura/?obra=rvr1909-juan&capitulo=8#pasaje-8-7', 'canonical', 'assets/linea-tiempo/mujer-adultera.png'],
     ['visión apocalíptica', 'La Corte Celestial', 'Alrededor del trono aparecen veinticuatro ancianos, cuatro seres vivientes cubiertos de ojos y siete lámparas de fuego que representan los siete espíritus de Dios.', 'Apocalipsis 4:4–8', 'lectura/?obra=rvr1909-apocalipsis&capitulo=4', 'canonical', 'assets/linea-tiempo/corte-celestial.png'],
@@ -424,6 +426,9 @@ if (timelineTrack) {
       link.textContent = label;
       card.append(link);
     };
+    if (item[1] === 'María Magdalena anuncia la resurrección a los discípulos') {
+      addReference('lectura/?obra=questions-bartholomew&capitulo=1#pasaje-1-1', 'Preguntas de Bartolomé 1:1 · relato pascual paralelo');
+    }
     if (item[1] === 'La creación del firmamento') {
       const badge = card.querySelector('.source-badge');
       badge.className = 'source-badge context';
@@ -582,6 +587,8 @@ if (timelineTrack) {
   moveOrderAfter('Jesús sale del sepulcro sostenido por dos seres celestiales', 'Los guardias quedan aterrados');
   moveOrderAfter('Los hijos de Simeón ven la luz en el Hades', 'Jesús sale del sepulcro sostenido por dos seres celestiales');
   moveOrderAfter('Los discípulos tocan a Jesús para comprobar que no es un fantasma', 'Las Apariciones post-Resurrección');
+  insertRequestedBefore('Las Apariciones post-Resurrección', ['María Magdalena anuncia la resurrección a los discípulos']);
+  insertRequestedBefore('Pentecostés', ['Jesús les muestra el abismo a los doce apóstoles']);
   moveOrderBefore('Muerte de Simón el Zelote', 'Muerte de Pedro');
   moveOrderBefore('Muerte de Judas Tadeo', 'Muerte de Pedro');
   moveOrderBefore('Cristo toma la forma de Gabriel y entra en María', 'Jesús bebé');
@@ -733,7 +740,9 @@ if (timelineTrack) {
     'El Camino al Gólgota': ['assets/linea-tiempo/camino-golgota.png', 'Jesús camina hacia el Gólgota cargando la cruz'],
     'El Juicio de Jesús': ['assets/linea-tiempo/juicio-jesus.png', 'Jesús comparece ante las autoridades durante su juicio'],
     'Jesús es azotado': ['assets/linea-tiempo/azotes-jesus.png', 'Jesús es azotado antes de la crucifixión'],
+    'María Magdalena anuncia la resurrección a los discípulos': ['assets/timeline/maria-magdalena-consuela-discipulos.png', 'Ilustración de María Magdalena hablando con los discípulos'],
     'Las Apariciones post-Resurrección': ['assets/linea-tiempo/apariciones.png', 'Jesús resucitado se aparece a sus discípulos'],
+    'Jesús les muestra el abismo a los doce apóstoles': ['assets/timeline/jesus-muestra-abismo.jpg', 'Jesús muestra el abismo a los apóstoles, varios de ellos postrados junto al borde'],
     'La Ascensión': ['assets/linea-tiempo/ascension.png', 'Jesús asciende al cielo ante sus discípulos'],
     'Jesús y la mujer acusada': ['assets/linea-tiempo/mujer-adultera.png', 'Jesús habla con la mujer acusada por sus adversarios'],
     'La Corte Celestial': ['assets/linea-tiempo/corte-celestial.png', 'Una visión del consejo celestial ante el trono de Dios'],

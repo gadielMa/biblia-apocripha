@@ -132,6 +132,12 @@
     "file": "apocalypse-peter.es.json"
   },
   {
+    "id": "questions-bartholomew",
+    "title": "Preguntas de Bartolomé (Evangelio de Bartolomé)",
+    "language": "en",
+    "file": "questions-bartholomew.en.json"
+  },
+  {
     "id": "gospel-peter",
     "title": "Gospel of Peter (M. R. James, 1924)",
     "language": "en",

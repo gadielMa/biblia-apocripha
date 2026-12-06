@@ -7,7 +7,7 @@ const sections = [
   ['ascendidos', 'Ascendidos', 'ascendidos.html', 'extinct-view', ''],
   ['biblia-y-grecia', 'Dioses y paralelismos', 'biblia-grecia.html', 'prayers-view', ''],
   ['biblia-manipulada', 'Biblia manipulada', 'biblia-manipulada.html', 'prayers-view', 'Fuentes, editores, relatos paralelos y diferencias internas en la composición de los libros bíblicos.'],
-  ['biblia-programada', 'Biblia programada', 'biblia-programada.html', 'prayers-view', '13 paralelismos entre los relatos bíblicos, la programación y el ciclo de vida del software.'],
+  ['biblia-programada', 'Biblia programada', 'biblia-programada.html', 'prayers-view', 'Cinco paralelismos entre los relatos bíblicos y la programación.'],
   ['calendario-jubileos', 'Calendario Los Jubileos', 'calendario-jubileos.html', 'jubilee-calendar-view', ''],
   ['campanas', 'Campanas', 'campanas.html', 'prayers-view', 'La historia, los símbolos y las tradiciones vinculadas con las campanas.'],
   ['catalogo', 'Catálogo', 'catalogo.html', 'catalog-view', 'Obras bíblicas y extracanónicas reunidas en el catálogo.'],
@@ -78,7 +78,7 @@ if (!section) {
     });
     if (section.id === 'catalogo') await import('./catalog-page.mjs?v=72');
     if (section.id === 'calendario-jubileos') initializeCalendar();
-    if (section.id === 'linea-de-tiempo') await import('./timeline-page.mjs?v=87');
+    if (section.id === 'linea-de-tiempo') await import('./timeline-page.mjs?v=88');
     if (section.id === 'arbol-genealogico') await import('./genealogy-page.mjs?v=73');
     if (section.id === 'dragones') await import('./dragones-page.mjs');
   } catch (error) {

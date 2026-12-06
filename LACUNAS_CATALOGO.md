@@ -57,7 +57,7 @@ Los manuscritos bíblicos de Qumrán, como el Gran Rollo de Isaías, deben apare
 ### Apócrifos cristianos y literatura temprana
 
 - Hechos de Bartolomé, Mateo, Tadeo y Bernabé.
-- Preguntas de Bartolomé / Evangelio de Bartolomé, diferenciando obras y tradiciones manuscritas.
+- Libro de la Resurrección de Jesucristo por el apóstol Bartolomé (obra copta distinta de las Preguntas de Bartolomé, ya incorporadas).
 - Evangelios de los Hebreos, de los Nazarenos y de los Ebionitas: sólo como **fragmentos y testimonios patrísticos**, no como evangelios completos.
 - 3 Corintios y la correspondencia Pablo–Séneca: con fecha, género y advertencia de pseudonimia.
 - 2 Clemente, cartas de Ignacio, carta de Policarpo, *Martirio de Policarpo* y Carta a Diogneto.

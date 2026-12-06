@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1240" viewBox="0 0 560 620">
+  <rect width="560" height="620" fill="#faf5e9"/>
+  <path d="M0 0H252L247 45L238 82L238 111L222 139L201 155L190 188L165 210L148 213L131 239L109 278L85 333L60 383L36 421L0 456Z" fill="#d5e7ec" stroke="#9bbdc4" stroke-width="2"/>
+  <path d="M257 72L301 52L347 55L394 75L410 123L408 172L400 209L410 256L400 324L380 356L343 371L308 354L274 363L232 345L203 311L166 301L150 272L156 235L181 210L207 188L224 152L244 134Z" fill="#afd3c0" stroke="#4e7866" stroke-width="2" stroke-dasharray="7 4"/>
+  <path d="M232 345L274 363L308 354L343 371L380 356L401 396L399 444L392 474L400 527L383 554L317 569L263 555L220 577L169 553L156 500L173 456L166 412L190 377Z" fill="#f2ca91" stroke="#9a5b2e" stroke-width="2" stroke-dasharray="7 4"/>
+  <path d="M413 0C403 24 415 62 408 94M410 126C405 156 416 182 408 220S418 269 410 299S418 345 411 382" fill="none" stroke="#689da9" stroke-width="3"/>
+  <path d="M405 91C419 86 426 98 425 112S410 133 402 122S397 101 405 91ZM408 382C425 372 437 383 440 406C446 435 427 452 433 482C430 498 413 501 407 483C399 461 407 437 402 416C395 401 397 390 408 382Z" fill="#b8d4dc" stroke="#689da9" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" fill="#213743">
+    <text x="66" y="134" font-size="16" letter-spacing="1">MAR</text>
+    <text x="34" y="156" font-size="16" letter-spacing="1">MEDITERRÁNEO</text>
+    <text x="282" y="179" font-size="31" font-weight="bold" text-anchor="middle">ISRAEL</text>
+    <text x="282" y="203" font-size="17" text-anchor="middle">Reino del norte</text>
+    <text x="276" y="492" font-size="31" font-weight="bold" text-anchor="middle">JUDÁ</text>
+    <text x="276" y="517" font-size="17" text-anchor="middle">Reino del sur</text>
+    <g font-size="16" font-weight="bold">
+      <circle cx="301" cy="268" r="5"/><text x="289" y="272" text-anchor="end">Samaria</text>
+      <circle cx="324" cy="284" r="5"/><text x="337" y="298">Siquem</text>
+      <circle cx="342" cy="407" r="5"/><text x="329" y="411" text-anchor="end">Jerusalén</text>
+      <circle cx="338" cy="429" r="5"/><text x="325" y="437" text-anchor="end">Belén</text>
+    </g>
+    <g fill="#365d69" font-size="15">
+      <text x="445" y="112">Mar de Galilea</text>
+      <text x="427" y="243">Río Jordán</text>
+      <text x="451" y="442">Mar Muerto</text>
+    </g>
+    <text x="505" y="40" text-anchor="middle" font-size="16" font-weight="bold">N</text>
+    <path d="M505 48L495 69L505 64L515 69Z"/>
+    <text x="280" y="597" text-anchor="middle" font-size="14" fill="#565a54">Mapa esquemático de los reinos antiguos · límites aproximados</text>
+  </g>
+</svg>
